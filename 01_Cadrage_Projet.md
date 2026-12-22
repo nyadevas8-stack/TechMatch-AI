@@ -1,5 +1,5 @@
 # 01 — DOCUMENT DE CADRAGE
-## ReSecond AI — Système intelligent de recommandation d'ordinateurs reconditionnés
+## ReSecond AI — Système intelligent de recommandation d'ordinateurs 
 
 **Type de projet :** Projet personnel — Data Engineering, Data Science, Machine Learning & MLOps
 
@@ -7,7 +7,7 @@
 
 ## 1. Contexte et problématique
 
-Le marché des ordinateurs reconditionnés propose aujourd'hui une grande diversité de produits, avec des caractéristiques techniques, des prix et des niveaux de qualité très variables. Malgré cette diversité, les utilisateurs rencontrent des difficultés pour identifier les équipements réellement adaptés à leurs besoins, à leurs usages et à leur budget.
+Le marché des ordinateurs propose aujourd'hui une grande diversité de produits, avec des caractéristiques techniques, des prix et des niveaux de qualité très variables. Malgré cette diversité, les utilisateurs rencontrent des difficultés pour identifier les équipements réellement adaptés à leurs besoins, à leurs usages et à leur budget.
 
 La recherche repose généralement sur une comparaison manuelle de nombreuses offres, ce qui peut être long et complexe, notamment pour les personnes ne maîtrisant pas les caractéristiques techniques des ordinateurs.
 
@@ -15,11 +15,11 @@ La recherche repose généralement sur une comparaison manuelle de nombreuses of
 
 ## 2. Objectifs du projet
 
-L'objectif principal est de concevoir une plateforme intelligente de recommandation d'ordinateurs reconditionnés, capable d'exploiter des données produits et de comprendre les besoins exprimés par les utilisateurs en langage naturel.
+L'objectif principal est de concevoir une plateforme intelligente de recommandation d'ordinateurs , capable d'exploiter des données produits et de comprendre les besoins exprimés par les utilisateurs en langage naturel.
 
 Le système devra notamment permettre de :
 
-- **Centraliser les données :** collecter et structurer des offres provenant de différentes sources afin de constituer un catalogue homogène d'ordinateurs reconditionnés.
+- **Centraliser les données :** collecter et structurer des offres provenant de différentes sources afin de constituer un catalogue homogène d'ordinateurs 
 - **Comprendre les besoins :** interpréter les demandes formulées en langage naturel et identifier les critères de recherche pertinents.
 - **Personnaliser les recommandations :** sélectionner les ordinateurs correspondant aux préférences, aux contraintes techniques et au budget de chaque utilisateur.
 - **Classer les résultats :** hiérarchiser les équipements selon leur adéquation avec les besoins exprimés.
@@ -27,7 +27,7 @@ Le système devra notamment permettre de :
 
 ## 3. Utilisateurs cibles
 
-La plateforme s'adresse principalement aux particuliers souhaitant acquérir un ordinateur reconditionné adapté à leurs usages, sans nécessairement posséder de connaissances techniques approfondies.
+La plateforme s'adresse principalement aux particuliers souhaitant acquérir un ordinateur adapté à leurs usages, sans nécessairement posséder de connaissances techniques approfondies.
 
 Les utilisateurs ciblés comprennent notamment :
 
@@ -40,7 +40,7 @@ Les utilisateurs ciblés comprennent notamment :
 
 Le système devra intégrer plusieurs fonctionnalités complémentaires :
 
-1. **Catalogue de produits :** consultation d'ordinateurs reconditionnés avec leurs caractéristiques techniques, leurs prix, leur état et leurs informations commerciales.
+1. **Catalogue de produits :** consultation d'ordinateurs avec leurs caractéristiques techniques, leurs prix, leur état et leurs informations commerciales.
 2. **Recherche en langage naturel :** possibilité de décrire librement ses besoins sans devoir renseigner manuellement chaque critère technique.
 3. **Analyse des besoins :** extraction des informations pertinentes de la requête afin de construire un profil de recherche exploitable.
 4. **Recommandation intelligente :** identification des ordinateurs les plus adaptés à partir de méthodes de recommandation fondées sur les caractéristiques des produits et, lorsque les données le permettront, sur les interactions des utilisateurs.
@@ -69,6 +69,6 @@ Ces technologies constituent une première orientation technique. Leur sélectio
 
 ## 6. Résultat attendu
 
-À terme, ReSecond AI devra proposer une solution fonctionnelle permettant à un utilisateur de décrire son besoin en langage naturel, d'obtenir une sélection d'ordinateurs reconditionnés classés par pertinence et de comprendre les raisons de chaque recommandation.
+À terme, ReSecond AI devra proposer une solution fonctionnelle permettant à un utilisateur de décrire son besoin en langage naturel, d'obtenir une sélection d'ordinateurs classés par pertinence et de comprendre les raisons de chaque recommandation.
 
 Au-delà du développement d'un algorithme de recommandation, le projet a pour ambition de mettre en œuvre une chaîne complète de valorisation des données, depuis leur collecte jusqu'à leur exploitation dans une application intelligente déployable et évolutive.
