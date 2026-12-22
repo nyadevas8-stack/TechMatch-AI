@@ -2,7 +2,7 @@
 # ReSecond AI 
 ### Système intelligent de recommandation d'ordinateurs reconditionnés
 
-ReSecond AI est un système intelligent qui accompagne les utilisateurs dans le choix d'un ordinateur reconditionné adapté à leurs besoins, leur utilisation et leur budget.
+ReSecond AI est  un système intelligent capable de recommander des ordinateurs adaptés aux besoins, aux usages et au budget des utilisateurs, à partir de différentes sources de données commerciales et techniques.
 
 Grâce au traitement du langage naturel et au Machine Learning, l'utilisateur peut exprimer librement ce qu'il recherche, sans avoir besoin de maîtriser les caractéristiques techniques d'un ordinateur.
 
