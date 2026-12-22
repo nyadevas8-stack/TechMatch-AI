@@ -1,5 +1,5 @@
 
-# ReSecond AI 
+# TechMatch AI
 ### Système intelligent de recommandation d'ordinateurs reconditionnés
 
 ReSecond AI est  un système intelligent capable de recommander des ordinateurs adaptés aux besoins, aux usages et au budget des utilisateurs, à partir de différentes sources de données commerciales et techniques.
@@ -14,7 +14,7 @@ Grâce au traitement du langage naturel et au Machine Learning, l'utilisateur pe
 
 > Bonjour, je suis étudiant et je cherche un ordinateur portable pour mes études. Je vais principalement utiliser Python, faire des recherches sur Internet, travailler sur des projets et utiliser plusieurs logiciels en même temps. Je dispose d'un budget maximum de 600 €. Je voudrais un ordinateur assez rapide, fiable et qui puisse me servir pendant plusieurs années.
 
-**Ce que fait ReSecond AI :**
+**Ce que fait TechMatch AI :**
 
 1. **Compréhension du besoin :** analyse de la demande en langage naturel pour identifier le profil d'utilisation et les contraintes de l'utilisateur.
 2. **Extraction des critères :** identification du budget, des usages, des attentes en matière de performances et des éventuelles contraintes.
@@ -34,4 +34,4 @@ Python · PostgreSQL · dbt · Apache Airflow · Scikit-learn · NLP · LLM · F
 
 ---
 
-*ReSecond AI — Rendre le choix d'un ordinateur reconditionné plus simple, intelligent et accessible.*
+*TechMatch AI — Rendre le choix d'un ordinateur plus simple, intelligent et accessible.*
