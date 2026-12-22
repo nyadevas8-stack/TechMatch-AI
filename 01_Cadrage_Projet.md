@@ -1,5 +1,5 @@
 # 01 — DOCUMENT DE CADRAGE
-## ReSecond AI — Système intelligent de recommandation d'ordinateurs 
+## TechMatch AI — Système intelligent de recommandation d'ordinateurs 
 
 **Type de projet :** Projet personnel — Data Engineering, Data Science, Machine Learning & MLOps
 
@@ -11,7 +11,7 @@ Le marché des ordinateurs propose aujourd'hui une grande diversité de produits
 
 La recherche repose généralement sur une comparaison manuelle de nombreuses offres, ce qui peut être long et complexe, notamment pour les personnes ne maîtrisant pas les caractéristiques techniques des ordinateurs.
 
-**ReSecond AI** vise à répondre à cette problématique en développant un système intelligent capable d'accompagner les utilisateurs dans leur recherche et de leur proposer des recommandations personnalisées, pertinentes et explicables.
+**TechMatch AI** vise à répondre à cette problématique en développant un système intelligent capable d'accompagner les utilisateurs dans leur recherche et de leur proposer des recommandations personnalisées, pertinentes et explicables.
 
 ## 2. Objectifs du projet
 
